@@ -1,3 +1,56 @@
-*.env
-*env/
-*venv/
+# Local environments
+.venv/
+venv/
+env/
+.env/
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Python build and test output
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.tox/
+.nox/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+nosetests.xml
+coverage/
+
+# Packaging tools
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# Local application and editor data
+.nicegui/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and local databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
